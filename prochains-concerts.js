@@ -4,11 +4,11 @@
 */
 
 const prochainsConcerts = [
-  { date: '27/11/26', lieu: 'DIJON (21)', salle: "Dij'Eat", horaire: '19h30 – 21h' },
-  { date: '28/11/26', lieu: 'AUTHUME (39)', salle: 'Soirée rock · 20h30', horaire: 'Dollmen + CYCLOPE' },
-  { date: '04/12/26', lieu: 'DOLE (39)', salle: 'Le Parisien', horaire: '19h30 – 23h' },
-  { date: '09/01/27', lieu: 'CHOISEY (39)', salle: 'Pub Le Callahan', horaire: '20h – 23h' }
-];
+  { date: '15/12/26', lieu: 'YOUTUBE', clip de "MEGASTOIRES", horaire: '12h00' },
+  { date: '16/12/26', lieu: 'Radio RCF DIJON', Talk, horaire: '11h00 - 11h45' },
+  { date: '09/01/27', lieu: 'CHOISEY (39)', salle: 'Pub Le Callahan', horaire: '19h30 – 23h' },
+  { date: '29/01/27', lieu: 'BESANCON (25)', salle: 'MJC Palente', horaire: 'En soirée' },
+  
 
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.td-mobile-dates-list').forEach(liste => {
