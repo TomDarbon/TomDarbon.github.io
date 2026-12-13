@@ -4,10 +4,10 @@
 */
 
 const prochainsConcerts = [
-  { date: '15/12/26', lieu: 'YOUTUBE', clip de "MEGASTOIRES", horaire: '12h00' },
-  { date: '16/12/26', lieu: 'Radio RCF DIJON', Talk, horaire: '11h00 - 11h45' },
+  { date: '15/12/26', lieu: 'YOUTUBE', salle: 'clip de "MEGASTOIRES"', horaire: '12h00' },
+  { date: '16/12/26', lieu: 'Radio RCF DIJON', salle: 'Talk', horaire: '11h00 - 11h45' },
   { date: '09/01/27', lieu: 'CHOISEY (39)', salle: 'Pub Le Callahan', horaire: '19h30 – 23h' },
-  { date: '29/01/27', lieu: 'BESANCON (25)', salle: 'MJC Palente', horaire: 'En soirée' },
+  { date: '29/01/27', lieu: 'BESANCON (25)', salle: 'MJC Palente', horaire: 'En soirée' }
   
 
 document.addEventListener('DOMContentLoaded', () => {
